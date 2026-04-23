@@ -1,0 +1,67 @@
+
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #bcc9a1;
+    font: Arial, sans-saref;
+}
+
+.note{
+    position: relative;
+    width: 50vw;
+    aspect-ratio: 16/10;
+    background:  #5c007e;
+    color: white;
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    font-size: 3vw;
+    border-radius: 20px;
+    padding: 20px;
+    clip-path: polygon(
+        3% 10%, 2% 5%, 10% 5%, 18% 8%, 25% 4%, 35% 6%,
+        45% 2%, 55% 7%, 65% 5%, 75% 6%, 85% 4%,
+        95% 8%, 92% 20%, 94% 30%, 100% 45%, 95% 60%, 
+        98% 80%, 92% 95%, 80% 90%, 70% 95%, 60% 90%, 
+        50% 98%, 40% 92%, 30% 94%, 20% 90%, 10% 96%,
+        2% 88%, 5% 70%, 0% 55%, 6% 40%, 1% 25%     
+    );
+}
+
+.heart{
+    position: absolute;
+    bottom: -25px;
+    width: 10vw;
+    aspect-ratio: 1;
+    background:  #eee5cf;
+    transform: translate( 50%, -50%) rotate(45deg);
+}
+
+.heart::before,
+.heart::after{
+    content: "";
+    position: absolute;
+    width: 10vw;
+    aspect-ratio: 1;
+    background: #eee5cf;
+    border-radius: 50%;
+}
+.heart::before{
+    top: -5vw;
+    left: 0;
+}
+
+.heart::after{
+    left: -5vw;
+    top: 0;
+}
+
+
+.container { margin-top: 50px; }
+#countdown { display: flex; justify-content: center; gap: 20px; font-size: 2em; }
+.time-box { background: #33333300; border-color: black; color: rgb(0, 0, 0); padding: 20px; border-radius: 10px; min-width: 80px; }
+.time-box span { display: block; font-weight: bold; }
+.time-box small { font-size: 0.5em; }
